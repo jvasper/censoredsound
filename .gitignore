@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+music-app/client/node_modules/
+music-app/server/node_modules/
+music-app/desktop/node_modules/
+
+# Build output
+music-app/client/dist/
+music-app/desktop/dist/
+
+# Environment variables
+music-app/server/.env
+
+# Uploads (user content)
+music-app/server/uploads/
+
+# Database
+music-app/server/*.db
+music-app/server/*.sqlite
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db

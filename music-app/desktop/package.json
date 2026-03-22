@@ -1,0 +1,32 @@
+{
+  "name": "music-app-desktop",
+  "version": "1.0.0",
+  "description": "Desktop client for music app",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "build": "electron-builder"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "^29.0.0",
+    "electron-builder": "^24.9.1"
+  },
+  "build": {
+    "appId": "com.musicapp.desktop",
+    "productName": "MusicApp",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js"
+    ],
+    "win": {
+      "target": "portable",
+      "signAndEditExecutable": false,
+      "sign": null
+    }
+  }
+}
